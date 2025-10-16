@@ -3,7 +3,7 @@ namespace ATM;
 
 public class AccountService
 {
-    private const string ACCOUNTS_FILE = "accounts.txt";
+    private const string ACCOUNTS_FILE = @"C:\Users\kvara\OneDrive\Desktop\accounts.txt";
 
     public Dictionary<string, Account> LoadAccounts()
     {

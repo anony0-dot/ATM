@@ -3,7 +3,7 @@ namespace ATM;
 
 public class LoanService
 {
-    private const string LOAN_FILE = "loan_requests.txt";
+    private const string LOAN_FILE = @"C:\\Users\\kvara\\OneDrive\\Desktop\\loan_requests.txt";
 
     public void AddLoanRequest(string username)
     {

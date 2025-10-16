@@ -57,7 +57,7 @@ public class Menu
         while (true)
         {
             Console.WriteLine("\n1) All accounts 2) Loan approval 3) Exit");
-            Console.Write("აირჩიე: ");
+            Console.Write("choose: ");
             string choice = Console.ReadLine();
 
             if (choice == "1")
